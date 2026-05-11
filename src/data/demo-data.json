@@ -1,0 +1,396 @@
+{
+  "bookmarks": [
+    {
+      "id": 14,
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "title": "openai.com",
+      "description": "",
+      "summary": "该页面介绍了 OpenAI 发布的新一代多模态模型 GPT-4o 的能力与特性，包括文本、图像、音频等多模态交互方式及其在效率和体验上的提升。",
+      "category": "技术",
+      "tags": [
+        "GPT-4o",
+        "多模态模型",
+        "人工智能",
+        "大语言模型",
+        "技术发布"
+      ],
+      "domain": "openai.com",
+      "status": "ready",
+      "createdAt": 1778302910044
+    },
+    {
+      "id": 20,
+      "url": "https://huggingface.co/blog",
+      "title": "Hugging Face – Blog",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "summary": "Hugging Face 官方博客主页，汇集最新的开源 AI 模型、技术实践、案例研究与社区文章。",
+      "category": "技术",
+      "tags": [
+        "人工智能",
+        "开源社区",
+        "技术博客",
+        "机器学习",
+        "模型应用"
+      ],
+      "domain": "huggingface.co",
+      "status": "ready",
+      "createdAt": 1778278571796
+    },
+    {
+      "id": 11,
+      "url": "https://www.notion.com/product",
+      "title": "The AI workspace that works for you. | Notion",
+      "description": "Build Custom Agents, search across all your apps, and automate busywork. The AI workspace where teams get more done, faster.",
+      "summary": "Notion 推出以 AI 为核心的工作空间与自定义智能 Agent，整合文档、项目、知识库和搜索等功能，帮助团队自动化重复工作并提升协作效率。",
+      "category": "工具",
+      "tags": [
+        "协作平台",
+        "AI 助手",
+        "知识管理",
+        "项目管理",
+        "效率工具"
+      ],
+      "domain": "notion.com",
+      "status": "ready",
+      "createdAt": 1778240156569
+    },
+    {
+      "id": 16,
+      "url": "https://news.ycombinator.com/",
+      "title": "Hacker News",
+      "description": "",
+      "summary": "Hacker News 是一个聚焦科技与创业的社区新闻聚合站，展示用户提交和投票的最新技术、编程与互联网话题。",
+      "category": "技术",
+      "tags": [
+        "技术社区",
+        "程序员",
+        "创业资讯",
+        "极客文化",
+        "新闻聚合"
+      ],
+      "domain": "news.ycombinator.com",
+      "status": "ready",
+      "createdAt": 1777890631043
+    },
+    {
+      "id": 18,
+      "url": "https://stripe.com/",
+      "title": "Stripe | 金融基础设施，托举营收增长",
+      "description": "Stripe 是一家金融服务平台，致力于帮助各类企业接受付款、建立灵活的计费模式以及管理资金流转。",
+      "summary": "Stripe 是面向全球企业的金融基础设施平台，提供支付、计费、发卡、风险控制等一体化解决方案，助力初创公司与大型企业实现营收增长和数字化转型。",
+      "category": "商业",
+      "tags": [
+        "在线支付",
+        "金融基础设施",
+        "SaaS 平台",
+        "企业服务",
+        "营收增长"
+      ],
+      "domain": "stripe.com",
+      "status": "ready",
+      "createdAt": 1777696928937
+    },
+    {
+      "id": 10,
+      "url": "https://github.com/features",
+      "title": "GitHub Features",
+      "description": "Get the right tools for the job. Automate your CI/CD and DevOps workflow with GitHub Actions, build securely, manage teams and projects, and review code in one place.",
+      "summary": "本页概览 GitHub 的主要功能与解决方案，包括 Copilot、Actions、Codespaces、安全和项目协作等开发工具与平台能力。",
+      "category": "技术",
+      "tags": [
+        "GitHub",
+        "开发平台",
+        "代码托管",
+        "协作开发",
+        "DevOps"
+      ],
+      "domain": "github.com",
+      "status": "ready",
+      "createdAt": 1777291944799
+    },
+    {
+      "id": 13,
+      "url": "https://www.figma.com/",
+      "title": "Figma: The Collaborative Interface Design Tool",
+      "description": "Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback all in one place.",
+      "summary": "Figma 是一款面向团队的在线协同设计工具，集界面设计、原型、白板、演示和 AI 代码生成于一体，帮助更高效地构建设计与产品。",
+      "category": "工具",
+      "tags": [
+        "协同设计",
+        "原型制作",
+        "UI工具",
+        "在线白板",
+        "AI设计"
+      ],
+      "domain": "figma.com",
+      "status": "ready",
+      "createdAt": 1777247458390
+    },
+    {
+      "id": 19,
+      "url": "https://every.to/",
+      "title": "Every",
+      "description": "Every — The only subscription you need to stay at the edge of AI. Ideas, apps, and training from practitioners who build with AI daily.",
+      "summary": "Every 是专注 AI 的付费内容与产品平台，通过专栏文章、播客和自研 AI 工具，帮助从业者紧跟前沿并提升工作效率。",
+      "category": "学习",
+      "tags": [
+        "AI 前沿",
+        "订阅内容",
+        "生产力工具",
+        "科技媒体",
+        "工作流优化"
+      ],
+      "domain": "every.to",
+      "status": "ready",
+      "createdAt": 1777075926768
+    },
+    {
+      "id": 7,
+      "url": "https://tailwindcss.com/docs/installation",
+      "title": "Installing with Vite - Installation",
+      "description": "Integrate Tailwind CSS with frameworks like Laravel, SvelteKit, React Router, and SolidJS.",
+      "summary": "该页面介绍如何在 Vite 项目中安装和集成 Tailwind CSS，并提供相关配置与文档导航入口。",
+      "category": "技术",
+      "tags": [
+        "Tailwind CSS",
+        "Vite",
+        "前端开发",
+        "安装配置",
+        "文档指南"
+      ],
+      "domain": "tailwindcss.com",
+      "status": "ready",
+      "createdAt": 1776932213358
+    },
+    {
+      "id": 9,
+      "url": "https://www.typescriptlang.org/",
+      "title": "JavaScript With Syntax For Types.",
+      "description": "TypeScript extends JavaScript by adding types to the language. TypeScript speeds up your development experience by catching errors and providing fixes before you even run your code.",
+      "summary": "该网页是 TypeScript 官方站点首页，介绍其在 JavaScript 基础上增加类型系统以提升开发效率和代码可靠性的特性，并提供上手资源。",
+      "category": "技术",
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "类型系统",
+        "前端开发",
+        "编程语言"
+      ],
+      "domain": "typescriptlang.org",
+      "status": "ready",
+      "createdAt": 1776125898567
+    },
+    {
+      "id": 15,
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "title": "Introducing Claude 3.5 Sonnet",
+      "description": "Introducing Claude 3.5 Sonnet—our most intelligent model yet. Sonnet now outperforms competitor models and Claude 3 Opus on key evaluations, at twice the speed.",
+      "summary": "网页介绍 Anthropic 发布的新模型 Claude 3.5 Sonnet，其在推理、编码和视觉能力上超越前代与竞品，并兼具高速度与性价比，同时推出 Artifacts 互动功能。",
+      "category": "技术",
+      "tags": [
+        "大模型",
+        "Claude 3.5",
+        "AI 推理",
+        "代码生成",
+        "视觉模型"
+      ],
+      "domain": "anthropic.com",
+      "status": "ready",
+      "createdAt": 1776064819807
+    },
+    {
+      "id": 8,
+      "url": "https://vitejs.dev/",
+      "title": "Vite",
+      "description": "Next Generation Frontend Tooling",
+      "summary": "Vite 是一个为现代 Web 应用提供极速开发和构建体验的前端构建工具官网，介绍其特性、生态与使用方式。",
+      "category": "技术",
+      "tags": [
+        "前端构建",
+        "开发工具",
+        "Vite",
+        "Web工程",
+        "开源项目"
+      ],
+      "domain": "vitejs.dev",
+      "status": "ready",
+      "createdAt": 1775903595705
+    },
+    {
+      "id": 12,
+      "url": "https://linear.app/",
+      "title": "Linear – The system for product development",
+      "description": "Purpose-built for planning and building products with AI agents.",
+      "summary": "Linear 是一个面向产品团队与 AI 代理的产品研发与项目管理系统，用于规划、跟踪与协作开发工作。",
+      "category": "工具",
+      "tags": [
+        "项目管理",
+        "产品研发",
+        "AI 工具",
+        "团队协作",
+        "效率提升"
+      ],
+      "domain": "linear.app",
+      "status": "ready",
+      "createdAt": 1775556284020
+    },
+    {
+      "id": 21,
+      "url": "https://www.smashingmagazine.com/",
+      "title": "Smashing Magazine — For Web Designers And Developers",
+      "description": "Magazine on CSS, JavaScript, front-end, accessibility, UX and design. For developers, designers and front-end engineers.",
+      "summary": "Smashing Magazine 是面向前端开发者和设计师的在线杂志，提供关于 CSS、JavaScript、UX、无障碍和产品设计等主题的文章与资源。",
+      "category": "技术",
+      "tags": [
+        "前端开发",
+        "网页设计",
+        "用户体验",
+        "CSS",
+        "JavaScript"
+      ],
+      "domain": "smashingmagazine.com",
+      "status": "ready",
+      "createdAt": 1774930943003
+    },
+    {
+      "id": 17,
+      "url": "https://www.theverge.com/tech",
+      "title": "Tech",
+      "description": "The latest tech news about the world’s best (and sometimes worst) hardware, apps, and much more. From top companies like Google and Apple to tiny startups vying for your attention, Verge Tech has the latest in what matters in technology daily.",
+      "summary": "The Verge Tech 频道，集中报道最新科技资讯与深度报道，涵盖硬件设备、应用服务、AI、评测及行业动态。",
+      "category": "技术",
+      "tags": [
+        "科技新闻",
+        "数码硬件",
+        "产品评测",
+        "互联网",
+        "人工智能"
+      ],
+      "domain": "theverge.com",
+      "status": "ready",
+      "createdAt": 1774613487749
+    },
+    {
+      "id": 6,
+      "url": "https://react.dev/",
+      "title": "React",
+      "description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+      "summary": "React 官方主页，介绍 React 作为构建 Web 和原生用户界面的组件化 JavaScript 库的核心概念和示例。",
+      "category": "技术",
+      "tags": [
+        "React",
+        "前端开发",
+        "组件化",
+        "JavaScript",
+        "UI框架"
+      ],
+      "domain": "react.dev",
+      "status": "ready",
+      "createdAt": 1774233256496
+    }
+  ],
+  "insights": {
+    "total": 16,
+    "categories": [
+      {
+        "name": "技术",
+        "count": 11
+      },
+      {
+        "name": "工具",
+        "count": 3
+      },
+      {
+        "name": "学习",
+        "count": 1
+      },
+      {
+        "name": "商业",
+        "count": 1
+      }
+    ],
+    "topTags": [
+      {
+        "name": "前端开发",
+        "count": 4
+      },
+      {
+        "name": "JavaScript",
+        "count": 3
+      },
+      {
+        "name": "人工智能",
+        "count": 3
+      },
+      {
+        "name": "项目管理",
+        "count": 2
+      },
+      {
+        "name": "Vite",
+        "count": 2
+      },
+      {
+        "name": "网页设计",
+        "count": 1
+      },
+      {
+        "name": "用户体验",
+        "count": 1
+      },
+      {
+        "name": "CSS",
+        "count": 1
+      },
+      {
+        "name": "开源社区",
+        "count": 1
+      },
+      {
+        "name": "技术博客",
+        "count": 1
+      },
+      {
+        "name": "机器学习",
+        "count": 1
+      },
+      {
+        "name": "模型应用",
+        "count": 1
+      }
+    ],
+    "overview": "你高度关注前端工程与产品化落地，同时紧跟前沿大模型与 AI 工具，将设计、开发、协作与工作流自动化结合，偏好实用框架、开发工具和一线科技媒体。",
+    "themes": [
+      {
+        "name": "前端开发与工程化",
+        "description": "关注 React、TypeScript、Vite、Tailwind 等前端技术栈与工程实践。",
+        "count": 6
+      },
+      {
+        "name": "AI 大模型与应用",
+        "description": "跟踪 GPT、Claude、Hugging Face 等大模型发布与实际应用场景。",
+        "count": 4
+      },
+      {
+        "name": "协作与项目管理工具",
+        "description": "关注 Figma、Notion、Linear、GitHub 等团队协作与研发工具。",
+        "count": 4
+      },
+      {
+        "name": "科技与创业资讯",
+        "description": "通过 Tech 媒体与社区获取最新科技、产品与创业动态。",
+        "count": 3
+      },
+      {
+        "name": "在线支付与商业基础设施",
+        "description": "了解 Stripe 等支撑互联网业务增长的商业与支付基础设施。",
+        "count": 1
+      }
+    ],
+    "recommendations": [
+      "系统学习 React+TS+Vite+Tailwind，做一个端到端小项目",
+      "对比体验 GPT-4o 与 Claude 3.5 在实际工作流中的差异",
+      "用 Notion/Linear 设计一套适合自己的 AI 辅助研发流程"
+    ]
+  }
+}
